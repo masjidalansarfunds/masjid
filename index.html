@@ -36,7 +36,63 @@
             background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
             min-height: 100vh;
         }
-        
+        /* قسم مراحل البناء */
+        .progress-section {
+            padding: 3rem 0;
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            margin-bottom: 2rem;
+        }
+
+        .progress-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: var(--primary-color);
+            position: relative;
+        }
+
+        .progress-title:after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 3px;
+            background-color: var(--accent-color);
+            margin: 10px auto;
+        }
+
+        .progress-gallery {
+            display: flex;
+            gap: 15px;
+            overflow-x: auto;
+            padding: 10px;
+            scroll-behavior: smooth;
+        }
+
+        .progress-gallery img {
+            height: 220px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s;
+        }
+
+        .progress-gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* شريط التمرير */
+        .progress-gallery::-webkit-scrollbar {
+            height: 10px;
+        }
+        .progress-gallery::-webkit-scrollbar-track {
+            background: #eee;
+            border-radius: 10px;
+        }
+        .progress-gallery::-webkit-scrollbar-thumb {
+            background: var(--secondary-color);
+            border-radius: 10px;
+        }
+
         .container {
             width: 90%;
             max-width: 1200px;
@@ -385,6 +441,7 @@
         </div>
     </section>
 
+
     <!-- قسم التبرع -->
     <section class="donation-section" id="donate">
         <div class="container">
@@ -419,7 +476,18 @@
             </div>
         </div>
     </section>
+    <!-- قسم مراحل البناء -->
+    <section class="progress-section" id="progress">
+        <div class="container">
+            <h2 class="progress-title">مراحل بناء المسجد</h2>
+            <div class="progress-gallery">
+                <img src="prog/1.jpg" alt="صورة 1">
+                <img src="prog/2.jpg" alt="صورة 2">
+                <img src="prog/3.jpg" alt="صورة 3">
 
+            </div>
+        </div>
+    </section>
     <!-- قسم معلومات المسجد -->
     <section class="info-section" id="info">
         <div class="container">
@@ -430,7 +498,12 @@
                     <ul class="contact-details">
     <li>
         <i class="fas fa-map-marker-alt"></i>
-        <span>الجزائر - ولاية الوادي - قمار - حي سيف النصر</span>
+        <span>
+  <a href="https://maps.app.goo.gl/v7ktRGWP6xQ5ARjU7" target="_blank">
+    الجزائر - ولاية الوادي - قمار - حي سيف النصر
+  </a>
+
+</span>
     </li>
     <li>
         <i class="fas fa-user-tie"></i>
